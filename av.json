@@ -1,0 +1,10 @@
+{
+    "sites": [
+        {
+            "name": "MISSAV", 
+            "type": 3, 
+            "api": "csp_miss",
+            "ext": "https://cdn.jsdelivr.net/gh/wuhuiyu101/huiyu@main/mafix-v2.js
+
+"
+        }
